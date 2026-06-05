@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>行政区划与空间数据实例图谱</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --panel: #ffffff;
+      --line: #dbe3ee;
+      --text: #1f2a37;
+      --muted: #56657a;
+      --blue: #2563eb;
+      --green: #0f766e;
+      --amber: #b45309;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%); color: var(--text); }
+    main { max-width: 1280px; margin: 0 auto; padding: 32px 24px 48px; }
+    h1 { margin: 0 0 8px; font-size: 32px; }
+    p.lead { margin: 0 0 24px; color: var(--muted); line-height: 1.7; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05); }
+    .k { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+    .v { font-size: 28px; font-weight: 700; }
+    .section { margin-top: 24px; }
+    .section h2 { font-size: 20px; margin: 0 0 12px; }
+    table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-size: 14px; }
+    th { background: #edf3fb; }
+    tr:last-child td { border-bottom: 0; }
+    code { background: #eef4ff; padding: 2px 6px; border-radius: 6px; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 960px) {
+      .grid, .two { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>行政区划与空间数据实例图谱</h1>
+    <p class="lead">这个页面展示本次构建结果的摘要，而不是把全量图谱直接渲染到浏览器。全量图谱已输出为 JSON。</p>
+
+    <section class="grid">
+      <div class="card"><div class="k">影响因素</div><div class="v">1</div></div>
+      <div class="card"><div class="k">分类表</div><div class="v">22</div></div>
+      <div class="card"><div class="k">因素类型</div><div class="v">134</div></div>
+      <div class="card"><div class="k">数据实例</div><div class="v">15326</div></div>
+    </section>
+
+    <section class="grid">
+      <div class="card"><div class="k">行政区根节点</div><div class="v">1</div></div>
+      <div class="card"><div class="k">省</div><div class="v">34</div></div>
+      <div class="card"><div class="k">市</div><div class="v">363</div></div>
+      <div class="card"><div class="k">县</div><div class="v">2874</div></div>
+    </section>
+
+    <section class="grid">
+      <div class="card"><div class="k">涉及行政区边</div><div class="v">16314</div></div>
+      <div class="card"><div class="k">因素匹配率</div><div class="v">100.00%</div></div>
+      <div class="card"><div class="k">县命中率</div><div class="v">99.99%</div></div>
+      <div class="card"><div class="k">空间摘要位置</div><div class="v">实例属性</div></div>
+    </section>
+
+    <section class="section two">
+      <div>
+        <h2>高频因素类型</h2>
+        <table>
+          <thead><tr><th>因素类型</th><th>代码</th><th>分类表</th><th>实例数</th></tr></thead>
+          <tbody>
+            <tr><td>生态保护红线</td><td><code>1301</code></td><td>3环水保要求</td><td>1909</td></tr><tr><td>匝道及其它道路</td><td><code>3007</code></td><td>22道路</td><td>1402</td></tr><tr><td>国道</td><td><code>3003</code></td><td>22道路</td><td>1398</td></tr><tr><td>县道及以下道路</td><td><code>3006</code></td><td>22道路</td><td>1377</td></tr><tr><td>省道</td><td><code>3004</code></td><td>22道路</td><td>1371</td></tr><tr><td>铁路</td><td><code>3001</code></td><td>22道路</td><td>1368</td></tr><tr><td>市道</td><td><code>3005</code></td><td>22道路</td><td>1359</td></tr><tr><td>高速公路</td><td><code>3002</code></td><td>22道路</td><td>1352</td></tr><tr><td>冻土</td><td><code>2207</code></td><td>6地质灾害</td><td>493</td></tr><tr><td>地震断裂带</td><td><code>2205</code></td><td>6地质灾害</td><td>384</td></tr><tr><td>滑坡</td><td><code>2201</code></td><td>6地质灾害</td><td>382</td></tr><tr><td>断层</td><td><code>2204</code></td><td>6地质灾害</td><td>369</td></tr><tr><td>地震带</td><td><code>2206</code></td><td>6地质灾害</td><td>361</td></tr><tr><td>地形破碎区</td><td><code>2203</code></td><td>6地质灾害</td><td>352</td></tr><tr><td>泥石流</td><td><code>2202</code></td><td>6地质灾害</td><td>342</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h2>高频县</h2>
+        <table>
+          <thead><tr><th>县</th><th>市</th><th>省</th><th>涉及实例边数</th></tr></thead>
+          <tbody>
+            <tr><td>巴宜区</td><td>林芝市</td><td>西藏自治区</td><td>1771</td></tr><tr><td>德钦县</td><td>迪庆藏族自治州</td><td>云南省</td><td>1213</td></tr><tr><td>左贡县</td><td>昌都市</td><td>西藏自治区</td><td>1156</td></tr><tr><td>芒康县</td><td>昌都市</td><td>西藏自治区</td><td>984</td></tr><tr><td>察隅县</td><td>林芝市</td><td>西藏自治区</td><td>844</td></tr><tr><td>卡若区</td><td>昌都市</td><td>西藏自治区</td><td>809</td></tr><tr><td>察雅县</td><td>昌都市</td><td>西藏自治区</td><td>754</td></tr><tr><td>洛隆县</td><td>昌都市</td><td>西藏自治区</td><td>744</td></tr><tr><td>波密县</td><td>林芝市</td><td>西藏自治区</td><td>719</td></tr><tr><td>工布江达县</td><td>林芝市</td><td>西藏自治区</td><td>695</td></tr><tr><td>八宿县</td><td>昌都市</td><td>西藏自治区</td><td>613</td></tr><tr><td>类乌齐县</td><td>昌都市</td><td>西藏自治区</td><td>515</td></tr><tr><td>江达县</td><td>昌都市</td><td>西藏自治区</td><td>515</td></tr><tr><td>丁青县</td><td>昌都市</td><td>西藏自治区</td><td>481</td></tr><tr><td>贡觉县</td><td>昌都市</td><td>西藏自治区</td><td>478</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>来源表统计</h2>
+      <table>
+        <thead><tr><th>来源表</th><th>实例数</th><th>按代码匹配</th><th>按名称匹配</th><th>unknown</th><th>涉及县边数</th></tr></thead>
+        <tbody>
+          <tr><td>一级林地WGS84</td><td>103</td><td>103</td><td>0</td><td>0</td><td>103</td></tr><tr><td>交通线WGS84</td><td>9627</td><td>9627</td><td>0</td><td>0</td><td>9803</td></tr><tr><td>保护区WGS84</td><td>420</td><td>420</td><td>0</td><td>0</td><td>570</td></tr><tr><td>其它禁止通过区WGS84</td><td>27</td><td>27</td><td>0</td><td>0</td><td>30</td></tr><tr><td>冰区WGS84</td><td>68</td><td>68</td><td>0</td><td>0</td><td>161</td></tr><tr><td>冻土WGS84</td><td>145</td><td>145</td><td>0</td><td>0</td><td>226</td></tr><tr><td>可跨越水体WGS84</td><td>9</td><td>9</td><td>0</td><td>0</td><td>38</td></tr><tr><td>地灾WGS84</td><td>2537</td><td>2537</td><td>0</td><td>0</td><td>2537</td></tr><tr><td>地震台WGS84</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>工矿区WGS84</td><td>92</td><td>92</td><td>0</td><td>0</td><td>108</td></tr><tr><td>文物遗迹WGS84</td><td>49</td><td>49</td><td>0</td><td>0</td><td>49</td></tr><tr><td>无人区WGS84</td><td>5</td><td>5</td><td>0</td><td>0</td><td>16</td></tr><tr><td>核心区缓冲区WGS84</td><td>208</td><td>208</td><td>0</td><td>0</td><td>332</td></tr><tr><td>水源地WGS84</td><td>61</td><td>61</td><td>0</td><td>0</td><td>61</td></tr><tr><td>生态红线WGS84</td><td>1909</td><td>1909</td><td>0</td><td>0</td><td>2146</td></tr><tr><td>禁止通过矿区WGS84</td><td>3</td><td>3</td><td>0</td><td>0</td><td>6</td></tr><tr><td>禁止通过规划区WGS84</td><td>36</td><td>36</td><td>0</td><td>0</td><td>37</td></tr><tr><td>规划区WGS84</td><td>10</td><td>10</td><td>0</td><td>0</td><td>10</td></tr><tr><td>风区WGS84</td><td>16</td><td>16</td><td>0</td><td>0</td><td>80</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>数据来源</h2>
+      <table>
+        <thead><tr><th>来源</th><th>路径</th><th>大小</th></tr></thead>
+        <tbody>
+          <tr><td>excel</td><td>C:\Users\11215\Desktop\知识图谱项目\选线数据分类体系20260422.xlsx</td><td>84682</td></tr><tr><td>gpkg</td><td>C:\Users\11215\Desktop\知识图谱项目\gaohaiba_features_wgs84_standard.gpkg</td><td>272883712</td></tr><tr><td>admin_json</td><td>C:\Users\11215\Desktop\问数_图谱化\gpt_5.5\data\admin_boundaries\geotoolcn\china_admin.json</td><td>157189</td></tr><tr><td>admin_province_geojson</td><td>C:\Users\11215\Desktop\问数_图谱化\gpt_5.5\data\admin_boundaries\geotoolcn\china_province.geojson</td><td>623008</td></tr><tr><td>admin_city_geojson</td><td>C:\Users\11215\Desktop\问数_图谱化\gpt_5.5\data\admin_boundaries\geotoolcn\china_city.geojson</td><td>3555851</td></tr><tr><td>admin_district_geojson</td><td>C:\Users\11215\Desktop\问数_图谱化\gpt_5.5\data\admin_boundaries\geotoolcn\china_district.geojson</td><td>25108184</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,848 @@
+{
+  "generated_at": "2026-06-05T15:47:45.027096",
+  "requirements": {
+    "node_types_only": [
+      "分类表",
+      "县",
+      "因素类型",
+      "市",
+      "影响因素",
+      "数据实例",
+      "省",
+      "行政区"
+    ],
+    "edge_types_only": [
+      "下级",
+      "包含因素",
+      "包含数据",
+      "涉及行政区"
+    ],
+    "orphan_data_instances": 0,
+    "every_instance_has_spatial_summary": true,
+    "duplicate_node_ids": 0
+  },
+  "classification": {
+    "sheet_count": 22,
+    "factor_count": 133,
+    "sheet_summaries": [
+      {
+        "sheet_name": "1保护区",
+        "status": "parsed",
+        "factor_count": 9,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "2景观环境",
+        "status": "parsed",
+        "factor_count": 8,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "3环水保要求",
+        "status": "parsed",
+        "factor_count": 5,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "4高程",
+        "status": "parsed",
+        "factor_count": 3,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "5水系湖泊",
+        "status": "parsed",
+        "factor_count": 4,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "线",
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "6地质灾害",
+        "status": "parsed",
+        "factor_count": 7,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "点",
+          "线",
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "7气象条件",
+        "status": "parsed",
+        "factor_count": 6,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "8通道清理",
+        "status": "parsed",
+        "factor_count": 13,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "9文化遗产及人文环境",
+        "status": "parsed",
+        "factor_count": 11,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "点",
+          "线",
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "10人口聚集区",
+        "status": "parsed",
+        "factor_count": 4,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "点",
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "11工业区",
+        "status": "parsed",
+        "factor_count": 4,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "12矿区",
+        "status": "parsed",
+        "factor_count": 8,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "13规划区",
+        "status": "parsed",
+        "factor_count": 4,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "14地方政策(删除)",
+        "status": "parsed",
+        "factor_count": 2,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "15其它",
+        "status": "parsed",
+        "factor_count": 1,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "点",
+          "线",
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "16地磁环境（完善）",
+        "status": "parsed",
+        "factor_count": 6,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "点",
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "17防火防爆",
+        "status": "parsed",
+        "factor_count": 7,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "点",
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "18防雪防冰防洪",
+        "status": "parsed",
+        "factor_count": 3,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "19能源设施",
+        "status": "parsed",
+        "factor_count": 8,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "点",
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "20线状能源设施",
+        "status": "parsed",
+        "factor_count": 6,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "线"
+        ]
+      },
+      {
+        "sheet_name": "21交通设施",
+        "status": "parsed",
+        "factor_count": 7,
+        "header_row_index": 1,
+        "factor_column": "因素类型",
+        "code_column": "代码",
+        "geometry_columns": [
+          "点",
+          "面"
+        ]
+      },
+      {
+        "sheet_name": "22道路",
+        "status": "parsed",
+        "factor_count": 7,
+        "header_row_index": 1,
+        "factor_column": "要素中类",
+        "code_column": "代码",
+        "geometry_columns": [
+          "线"
+        ]
+      }
+    ]
+  },
+  "admin_data": {
+    "source": {
+      "name": "GeoToolCN 2.0.1",
+      "download_url": "https://pypi.org/project/geotool-cn/",
+      "notes": "WGS84 province/city/district GeoJSON and china_admin.json packaged in GeoToolCN."
+    },
+    "province_count": 34,
+    "city_count": 363,
+    "county_count": 2874,
+    "crs": "EPSG:4326"
+  },
+  "node_counts": {
+    "分类表": 22,
+    "县": 2874,
+    "因素类型": 134,
+    "市": 363,
+    "影响因素": 1,
+    "数据实例": 15326,
+    "省": 34,
+    "行政区": 1
+  },
+  "edge_counts": {
+    "下级": 3129,
+    "包含因素": 155,
+    "包含数据": 15326,
+    "涉及行政区": 16314
+  },
+  "factor_matching": {
+    "total_instances": 15326,
+    "matched_by_code": 15326,
+    "matched_by_name": 0,
+    "matched_by_type_name": 0,
+    "unknown_count": 0,
+    "matched_rate": 1.0,
+    "unknown_rate": 0.0,
+    "unknown_examples": []
+  },
+  "spatial_linking": {
+    "linked": 14653,
+    "multi_match": 671,
+    "unmatched": 2,
+    "invalid_geometry": 0,
+    "linked_rate": 0.9998695028056896,
+    "status_model": [
+      "linked",
+      "multi_match",
+      "unmatched",
+      "invalid_geometry"
+    ]
+  },
+  "source_table_stats": [
+    {
+      "source_table": "一级林地WGS84",
+      "instance_count": 103,
+      "matched_by_code": 103,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 103,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 0
+    },
+    {
+      "source_table": "交通线WGS84",
+      "instance_count": 9627,
+      "matched_by_code": 9627,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 9803,
+      "invalid_geometry": 0,
+      "unmatched_count": 1,
+      "multi_match_count": 177
+    },
+    {
+      "source_table": "保护区WGS84",
+      "instance_count": 420,
+      "matched_by_code": 420,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 570,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 70
+    },
+    {
+      "source_table": "其它禁止通过区WGS84",
+      "instance_count": 27,
+      "matched_by_code": 27,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 30,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 3
+    },
+    {
+      "source_table": "冰区WGS84",
+      "instance_count": 68,
+      "matched_by_code": 68,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 161,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 33
+    },
+    {
+      "source_table": "冻土WGS84",
+      "instance_count": 145,
+      "matched_by_code": 145,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 226,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 61
+    },
+    {
+      "source_table": "可跨越水体WGS84",
+      "instance_count": 9,
+      "matched_by_code": 9,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 38,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 8
+    },
+    {
+      "source_table": "地灾WGS84",
+      "instance_count": 2537,
+      "matched_by_code": 2537,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 2537,
+      "invalid_geometry": 0,
+      "unmatched_count": 1,
+      "multi_match_count": 1
+    },
+    {
+      "source_table": "地震台WGS84",
+      "instance_count": 1,
+      "matched_by_code": 1,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 1,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 0
+    },
+    {
+      "source_table": "工矿区WGS84",
+      "instance_count": 92,
+      "matched_by_code": 92,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 108,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 15
+    },
+    {
+      "source_table": "文物遗迹WGS84",
+      "instance_count": 49,
+      "matched_by_code": 49,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 49,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 0
+    },
+    {
+      "source_table": "无人区WGS84",
+      "instance_count": 5,
+      "matched_by_code": 5,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 16,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 5
+    },
+    {
+      "source_table": "核心区缓冲区WGS84",
+      "instance_count": 208,
+      "matched_by_code": 208,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 332,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 75
+    },
+    {
+      "source_table": "水源地WGS84",
+      "instance_count": 61,
+      "matched_by_code": 61,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 61,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 0
+    },
+    {
+      "source_table": "生态红线WGS84",
+      "instance_count": 1909,
+      "matched_by_code": 1909,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 2146,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 207
+    },
+    {
+      "source_table": "禁止通过矿区WGS84",
+      "instance_count": 3,
+      "matched_by_code": 3,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 6,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 1
+    },
+    {
+      "source_table": "禁止通过规划区WGS84",
+      "instance_count": 36,
+      "matched_by_code": 36,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 37,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 1
+    },
+    {
+      "source_table": "规划区WGS84",
+      "instance_count": 10,
+      "matched_by_code": 10,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 10,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 0
+    },
+    {
+      "source_table": "风区WGS84",
+      "instance_count": 16,
+      "matched_by_code": 16,
+      "matched_by_name": 0,
+      "matched_by_type_name": 0,
+      "unknown_count": 0,
+      "county_edge_count": 80,
+      "invalid_geometry": 0,
+      "unmatched_count": 0,
+      "multi_match_count": 14
+    }
+  ],
+  "top_factors": [
+    {
+      "id": "因素类型:3环水保要求:1301",
+      "name": "生态保护红线",
+      "code": "1301",
+      "sheet_name": "3环水保要求",
+      "instance_count": 1909
+    },
+    {
+      "id": "因素类型:22道路:3007",
+      "name": "匝道及其它道路",
+      "code": "3007",
+      "sheet_name": "22道路",
+      "instance_count": 1402
+    },
+    {
+      "id": "因素类型:22道路:3003",
+      "name": "国道",
+      "code": "3003",
+      "sheet_name": "22道路",
+      "instance_count": 1398
+    },
+    {
+      "id": "因素类型:22道路:3006",
+      "name": "县道及以下道路",
+      "code": "3006",
+      "sheet_name": "22道路",
+      "instance_count": 1377
+    },
+    {
+      "id": "因素类型:22道路:3004",
+      "name": "省道",
+      "code": "3004",
+      "sheet_name": "22道路",
+      "instance_count": 1371
+    },
+    {
+      "id": "因素类型:22道路:3001",
+      "name": "铁路",
+      "code": "3001",
+      "sheet_name": "22道路",
+      "instance_count": 1368
+    },
+    {
+      "id": "因素类型:22道路:3005",
+      "name": "市道",
+      "code": "3005",
+      "sheet_name": "22道路",
+      "instance_count": 1359
+    },
+    {
+      "id": "因素类型:22道路:3002",
+      "name": "高速公路",
+      "code": "3002",
+      "sheet_name": "22道路",
+      "instance_count": 1352
+    },
+    {
+      "id": "因素类型:6地质灾害:2207",
+      "name": "冻土",
+      "code": "2207",
+      "sheet_name": "6地质灾害",
+      "instance_count": 493
+    },
+    {
+      "id": "因素类型:6地质灾害:2205",
+      "name": "地震断裂带",
+      "code": "2205",
+      "sheet_name": "6地质灾害",
+      "instance_count": 384
+    },
+    {
+      "id": "因素类型:6地质灾害:2201",
+      "name": "滑坡",
+      "code": "2201",
+      "sheet_name": "6地质灾害",
+      "instance_count": 382
+    },
+    {
+      "id": "因素类型:6地质灾害:2204",
+      "name": "断层",
+      "code": "2204",
+      "sheet_name": "6地质灾害",
+      "instance_count": 369
+    },
+    {
+      "id": "因素类型:6地质灾害:2206",
+      "name": "地震带",
+      "code": "2206",
+      "sheet_name": "6地质灾害",
+      "instance_count": 361
+    },
+    {
+      "id": "因素类型:6地质灾害:2203",
+      "name": "地形破碎区",
+      "code": "2203",
+      "sheet_name": "6地质灾害",
+      "instance_count": 352
+    },
+    {
+      "id": "因素类型:6地质灾害:2202",
+      "name": "泥石流",
+      "code": "2202",
+      "sheet_name": "6地质灾害",
+      "instance_count": 342
+    },
+    {
+      "id": "因素类型:3环水保要求:1303",
+      "name": "保护林",
+      "code": "1303",
+      "sheet_name": "3环水保要求",
+      "instance_count": 103
+    },
+    {
+      "id": "因素类型:1保护区:1101",
+      "name": "自然保护区",
+      "code": "1101",
+      "sheet_name": "1保护区",
+      "instance_count": 77
+    },
+    {
+      "id": "因素类型:1保护区:1102",
+      "name": "生态保护区",
+      "code": "1102",
+      "sheet_name": "1保护区",
+      "instance_count": 77
+    },
+    {
+      "id": "因素类型:1保护区:1103",
+      "name": "地质遗迹保护区",
+      "code": "1103",
+      "sheet_name": "1保护区",
+      "instance_count": 75
+    },
+    {
+      "id": "因素类型:1保护区:1104",
+      "name": "地貌自然保护区",
+      "code": "1104",
+      "sheet_name": "1保护区",
+      "instance_count": 70
+    }
+  ],
+  "top_districts": [
+    {
+      "id": "行政区:县区:540402",
+      "name": "巴宜区",
+      "province": "西藏自治区",
+      "city": "林芝市",
+      "instance_edge_count": 1771
+    },
+    {
+      "id": "行政区:县区:533422",
+      "name": "德钦县",
+      "province": "云南省",
+      "city": "迪庆藏族自治州",
+      "instance_edge_count": 1213
+    },
+    {
+      "id": "行政区:县区:540327",
+      "name": "左贡县",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 1156
+    },
+    {
+      "id": "行政区:县区:540328",
+      "name": "芒康县",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 984
+    },
+    {
+      "id": "行政区:县区:540425",
+      "name": "察隅县",
+      "province": "西藏自治区",
+      "city": "林芝市",
+      "instance_edge_count": 844
+    },
+    {
+      "id": "行政区:县区:540302",
+      "name": "卡若区",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 809
+    },
+    {
+      "id": "行政区:县区:540325",
+      "name": "察雅县",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 754
+    },
+    {
+      "id": "行政区:县区:540329",
+      "name": "洛隆县",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 744
+    },
+    {
+      "id": "行政区:县区:540424",
+      "name": "波密县",
+      "province": "西藏自治区",
+      "city": "林芝市",
+      "instance_edge_count": 719
+    },
+    {
+      "id": "行政区:县区:540421",
+      "name": "工布江达县",
+      "province": "西藏自治区",
+      "city": "林芝市",
+      "instance_edge_count": 695
+    },
+    {
+      "id": "行政区:县区:540326",
+      "name": "八宿县",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 613
+    },
+    {
+      "id": "行政区:县区:540323",
+      "name": "类乌齐县",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 515
+    },
+    {
+      "id": "行政区:县区:540321",
+      "name": "江达县",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 515
+    },
+    {
+      "id": "行政区:县区:540324",
+      "name": "丁青县",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 481
+    },
+    {
+      "id": "行政区:县区:540322",
+      "name": "贡觉县",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 478
+    },
+    {
+      "id": "行政区:县区:540423",
+      "name": "墨脱县",
+      "province": "西藏自治区",
+      "city": "林芝市",
+      "instance_edge_count": 456
+    },
+    {
+      "id": "行政区:县区:540622",
+      "name": "比如县",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "instance_edge_count": 447
+    },
+    {
+      "id": "行政区:县区:540422",
+      "name": "米林县",
+      "province": "西藏自治区",
+      "city": "林芝市",
+      "instance_edge_count": 375
+    },
+    {
+      "id": "行政区:县区:513331",
+      "name": "白玉县",
+      "province": "四川省",
+      "city": "甘孜藏族自治州",
+      "instance_edge_count": 363
+    },
+    {
+      "id": "行政区:县区:540330",
+      "name": "边坝县",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "instance_edge_count": 357
+    }
+  ]
+}

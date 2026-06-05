@@ -48,7 +48,7 @@
 ## 运行
 
 ```powershell
-cd gpt_5.5
+cd coding
 python run_build.py
 ```
 
@@ -85,7 +85,7 @@ User: neo4j
 项目提供了 Neo4j Browser 样式文件：
 
 ```text
-gpt_5.5/neo4j-browser-style.grass
+coding/neo4j-browser-style.grass
 ```
 
 当前版本不再写入通用标签 `GraphNode`，只保留业务标签。因此 Neo4j Browser 在执行 `:style reset` 后，会直接使用它自带的按标签配色系统。
@@ -104,6 +104,6 @@ gpt_5.5/neo4j-browser-style.grass
 ## 测试
 
 ```powershell
-cd gpt_5.5
+cd coding
 python -m pytest
 ```

@@ -46,7 +46,7 @@
 ### 安装
 
 ```bash
-cd gpt_5.5
+cd coding
 pip install -e .
 ```
 
@@ -89,7 +89,7 @@ admin-spatial-graph/
 ├── 代码审核报告.md                      # 代码审核文档
 ├── 最终方案_行政区划与空间数据实例图谱_交接文档.md  # 交接文档
 ├── 新版图谱_节点和边规划.html           # 规划说明页
-└── gpt_5.5/                            # 核心代码
+└── coding/                             # 核心代码
     ├── README.md                       # 详细文档
     ├── build_config.json               # 构建配置
     ├── run_build.py                    # 入口脚本

@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-06-05T15:47:45.035489",
+  "files": {
+    "excel": {
+      "path": "C:\\Users\\11215\\Desktop\\知识图谱项目\\选线数据分类体系20260422.xlsx",
+      "size_bytes": 84682,
+      "last_modified": "2026-05-12T15:56:42.362827"
+    },
+    "gpkg": {
+      "path": "C:\\Users\\11215\\Desktop\\知识图谱项目\\gaohaiba_features_wgs84_standard.gpkg",
+      "size_bytes": 272883712,
+      "last_modified": "2026-05-28T20:56:04.088367",
+      "crs": "EPSG:4326"
+    },
+    "admin_json": {
+      "path": "C:\\Users\\11215\\Desktop\\问数_图谱化\\gpt_5.5\\data\\admin_boundaries\\geotoolcn\\china_admin.json",
+      "size_bytes": 157189,
+      "last_modified": "2026-06-04T17:59:57.979887"
+    },
+    "admin_province_geojson": {
+      "path": "C:\\Users\\11215\\Desktop\\问数_图谱化\\gpt_5.5\\data\\admin_boundaries\\geotoolcn\\china_province.geojson",
+      "size_bytes": 623008,
+      "last_modified": "2026-06-04T17:59:58.091636"
+    },
+    "admin_city_geojson": {
+      "path": "C:\\Users\\11215\\Desktop\\问数_图谱化\\gpt_5.5\\data\\admin_boundaries\\geotoolcn\\china_city.geojson",
+      "size_bytes": 3555851,
+      "last_modified": "2026-06-04T17:59:57.994958"
+    },
+    "admin_district_geojson": {
+      "path": "C:\\Users\\11215\\Desktop\\问数_图谱化\\gpt_5.5\\data\\admin_boundaries\\geotoolcn\\china_district.geojson",
+      "size_bytes": 25108184,
+      "last_modified": "2026-06-04T17:59:58.088112"
+    }
+  },
+  "admin_source": {
+    "name": "GeoToolCN 2.0.1",
+    "download_url": "https://pypi.org/project/geotool-cn/",
+    "notes": "WGS84 province/city/district GeoJSON and china_admin.json packaged in GeoToolCN."
+  }
+}
