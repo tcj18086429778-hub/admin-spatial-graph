@@ -48,28 +48,27 @@
 ## 运行
 
 ```powershell
-cd C:\Users\11215\Desktop\问数_图谱化\gpt_5.5
-python .\run_build.py
+cd gpt_5.5
+python run_build.py
 ```
 
 如果需要写入 Neo4j：
 
 ```powershell
-python .\run_build.py --neo4j-uri neo4j://localhost:7687 --neo4j-user neo4j --neo4j-password qqqq1111
+python run_build.py --neo4j-uri neo4j://localhost:7687 --neo4j-user neo4j --neo4j-password your_password
 ```
 
-## 内网访问 Neo4j
+## Neo4j 配置
 
-当前本机 Neo4j 已配置为内网可访问：
+本机 Neo4j 默认配置：
 
 ```text
-Browser: http://10.10.4.21:7474
-Bolt: neo4j://10.10.4.21:7687
+Browser: http://localhost:7474
+Bolt: neo4j://localhost:7687
 User: neo4j
-Password: qqqq1111
 ```
 
-另一台公司内网电脑访问 `http://10.10.4.21:7474` 即可打开图谱。若本机内网 IP 变化，需要同步更新 `D:\Neo4j\neo4j-community-5.26.23\conf\neo4j.conf` 中的 `server.default_advertised_address`。
+密码请在运行时通过命令行参数或环境变量提供，不要硬编码在代码中。
 
 ## 输出
 
@@ -86,7 +85,7 @@ Password: qqqq1111
 项目提供了 Neo4j Browser 样式文件：
 
 ```text
-C:\Users\11215\Desktop\问数_图谱化\gpt_5.5\neo4j-browser-style.grass
+gpt_5.5/neo4j-browser-style.grass
 ```
 
 当前版本不再写入通用标签 `GraphNode`，只保留业务标签。因此 Neo4j Browser 在执行 `:style reset` 后，会直接使用它自带的按标签配色系统。
@@ -105,6 +104,6 @@ C:\Users\11215\Desktop\问数_图谱化\gpt_5.5\neo4j-browser-style.grass
 ## 测试
 
 ```powershell
-cd C:\Users\11215\Desktop\问数_图谱化\gpt_5.5
+cd gpt_5.5
 python -m pytest
 ```
