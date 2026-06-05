@@ -1,0 +1,32 @@
+{
+  "excel_path": "C:\\Users\\11215\\Desktop\\知识图谱项目\\选线数据分类体系20260422.xlsx",
+  "gpkg_path": "C:\\Users\\11215\\Desktop\\知识图谱项目\\gaohaiba_features_wgs84_standard.gpkg",
+  "admin_data_dir": "data\\admin_boundaries\\geotoolcn",
+  "output_dir": "output",
+  "excluded_sheets": [
+    "选线要素分类及代码"
+  ],
+  "admin_source": {
+    "name": "GeoToolCN 2.0.1",
+    "download_url": "https://pypi.org/project/geotool-cn/",
+    "notes": "WGS84 province/city/district GeoJSON and china_admin.json packaged in GeoToolCN."
+  },
+  "layer_sheet_hints": {
+    "保护区WGS84": "1保护区",
+    "核心区缓冲区WGS84": "1保护区",
+    "生态红线WGS84": "3环水保要求",
+    "一级林地WGS84": "3环水保要求",
+    "可跨越水体WGS84": "5水系湖泊",
+    "水源地WGS84": "5水系湖泊",
+    "地灾WGS84": "6地质灾害",
+    "冰区WGS84": "7气象条件",
+    "风区WGS84": "7气象条件",
+    "文物遗迹WGS84": "9文化遗产及人文环境",
+    "工矿区WGS84": "12矿区",
+    "规划区WGS84": "13规划区",
+    "禁止通过规划区WGS84": "13规划区",
+    "交通线WGS84": "22道路",
+    "其它禁止通过区WGS84": "15其它",
+    "无人区WGS84": "15其它"
+  }
+}

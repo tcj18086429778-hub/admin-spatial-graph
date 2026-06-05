@@ -1,0 +1,84 @@
+node {
+  diameter: 48px;
+  color: #9CA3AF;
+  border-color: #6B7280;
+  border-width: 2px;
+  text-color-internal: #FFFFFF;
+  font-size: 10px;
+  caption: "{name}";
+}
+
+node.行政区 {
+  color: #1E3A8A;
+  border-color: #172554;
+  diameter: 64px;
+  caption: "{name}";
+}
+
+node.省 {
+  color: #2563EB;
+  border-color: #1D4ED8;
+  caption: "{name}";
+}
+
+node.市 {
+  color: #38BDF8;
+  border-color: #0284C7;
+  caption: "{name}";
+}
+
+node.县 {
+  color: #93C5FD;
+  border-color: #2563EB;
+  caption: "{name}";
+}
+
+node.影响因素 {
+  color: #047857;
+  border-color: #065F46;
+  diameter: 64px;
+  caption: "{name}";
+}
+
+node.分类表 {
+  color: #10B981;
+  border-color: #047857;
+  caption: "{name}";
+}
+
+node.因素类型 {
+  color: #F59E0B;
+  border-color: #B45309;
+  caption: "{name}";
+}
+
+node.数据实例 {
+  color: #EF4444;
+  border-color: #B91C1C;
+  caption: "{name}";
+}
+
+relationship {
+  color: #A5ABB6;
+  shaft-width: 2px;
+  font-size: 9px;
+  padding: 3px;
+  text-color-external: #374151;
+  caption: "<type>";
+}
+
+relationship.下级 {
+  color: #2563EB;
+}
+
+relationship.包含因素 {
+  color: #059669;
+}
+
+relationship.包含数据 {
+  color: #D97706;
+}
+
+relationship.涉及行政区 {
+  color: #DC2626;
+}

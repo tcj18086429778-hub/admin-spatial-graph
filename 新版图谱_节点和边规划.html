@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>新版图谱节点和边规划</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      color: #1f2937;
+      background: #f6f7f9;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 32px 24px 48px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: 0;
+    }
+
+    .intro {
+      margin: 0 0 24px;
+      color: #4b5563;
+      line-height: 1.7;
+    }
+
+    .diagram {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .panel {
+      background: #ffffff;
+      border: 1px solid #d7dce2;
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .panel h2 {
+      margin: 0 0 16px;
+      font-size: 20px;
+    }
+
+    .tree {
+      display: grid;
+      gap: 12px;
+    }
+
+    .node {
+      min-height: 48px;
+      border: 2px solid #334155;
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .node small {
+      display: block;
+      margin-top: 4px;
+      font-size: 12px;
+      font-weight: 400;
+      color: #64748b;
+    }
+
+    .admin {
+      border-color: #2563eb;
+      background: #eff6ff;
+    }
+
+    .sheet {
+      border-color: #0f766e;
+      background: #ecfdf5;
+    }
+
+    .factor {
+      border-color: #7c3aed;
+      background: #f5f3ff;
+    }
+
+    .record {
+      border-color: #b45309;
+      background: #fffbeb;
+    }
+
+    .location {
+      border-color: #475569;
+      background: #f8fafc;
+    }
+
+    .arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 28px;
+      color: #374151;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .arrow::before,
+    .arrow::after {
+      content: "";
+      height: 1px;
+      background: #9ca3af;
+      flex: 1;
+      max-width: 80px;
+    }
+
+    .arrow span {
+      padding: 0 10px;
+      white-space: nowrap;
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: minmax(128px, 1fr) 94px minmax(128px, 1fr) 94px minmax(128px, 1fr) 94px minmax(128px, 1fr);
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .flow .arrow {
+      min-width: 86px;
+    }
+
+    .legend {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .legend-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      padding: 10px;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+    }
+
+    .swatch {
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      border: 2px solid #334155;
+      flex: 0 0 auto;
+      margin-top: 2px;
+    }
+
+    .caption {
+      margin: 18px 0 0;
+      color: #4b5563;
+      line-height: 1.7;
+    }
+
+    .edge-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      background: #ffffff;
+      border: 1px solid #d7dce2;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .edge-table th,
+    .edge-table td {
+      border-bottom: 1px solid #e5e7eb;
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .edge-table th {
+      background: #eef2f7;
+      font-weight: 700;
+    }
+
+    .edge-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    @media (max-width: 860px) {
+      .diagram {
+        grid-template-columns: 1fr;
+      }
+
+      .legend {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>新版图谱节点和边规划</h1>
+    <p class="intro">
+      这一版图谱分成两块：一块是“行政区划树”，表达省、市、县的上下级；另一块是“空间数据目录”，用 Excel 的 sheet 作为分类表，因素类型作为子节点，GPKG 每条数据作为实例，并挂接空间位置。
+    </p>
+
+    <section class="diagram">
+      <div class="panel">
+        <h2>行政区划模块</h2>
+        <div class="tree">
+          <div class="node admin">省<small>例如：四川省</small></div>
+          <div class="arrow"><span>下级</span></div>
+          <div class="node admin">市<small>例如：成都市</small></div>
+          <div class="arrow"><span>下级</span></div>
+          <div class="node admin">县 / 区<small>例如：双流区</small></div>
+        </div>
+        <p class="caption">
+          行政区只表达层级关系，不把 GPKG 数据当成行政区的子级。
+        </p>
+      </div>
+
+      <div class="panel">
+        <h2>空间数据模块</h2>
+        <div class="flow">
+          <div class="node sheet">分类表<small>Excel 每个 sheet</small></div>
+          <div class="arrow"><span>包含因素</span></div>
+          <div class="node factor">因素类型<small>自然保护区、生态红线、省道</small></div>
+          <div class="arrow"><span>包含数据</span></div>
+          <div class="node record">数据实例<small>GPKG 中的一条数据</small></div>
+          <div class="arrow"><span>拥有位置</span></div>
+          <div class="node location">空间位置<small>几何类型、中心点、范围</small></div>
+        </div>
+        <p class="caption">
+          这一块把 Excel 分类和 GPKG 实例合并展示：从分类表展开到因素类型，再展开到具体数据和位置。
+        </p>
+      </div>
+    </section>
+
+    <section class="legend">
+      <div class="legend-item">
+        <span class="swatch" style="border-color:#2563eb;background:#eff6ff"></span>
+        <div><strong>行政区</strong><br>省、市、县三级行政区划节点。</div>
+      </div>
+      <div class="legend-item">
+        <span class="swatch" style="border-color:#0f766e;background:#ecfdf5"></span>
+        <div><strong>分类表</strong><br>来自《选线数据分类体系20260422.xlsx》的每个 sheet。</div>
+      </div>
+      <div class="legend-item">
+        <span class="swatch" style="border-color:#7c3aed;background:#f5f3ff"></span>
+        <div><strong>因素类型</strong><br>sheet 里的具体类型，例如自然保护区、河流、省道。</div>
+      </div>
+      <div class="legend-item">
+        <span class="swatch" style="border-color:#b45309;background:#fffbeb"></span>
+        <div><strong>数据实例</strong><br>GPKG 中每一条具体数据。</div>
+      </div>
+      <div class="legend-item">
+        <span class="swatch" style="border-color:#475569;background:#f8fafc"></span>
+        <div><strong>空间位置</strong><br>数据实例的空间摘要，例如几何类型、中心点、边界范围。</div>
+      </div>
+    </section>
+
+    <table class="edge-table">
+      <thead>
+        <tr>
+          <th>边</th>
+          <th>连接方式</th>
+          <th>含义</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>下级</td>
+          <td>行政区 -> 行政区</td>
+          <td>省下面有市，市下面有县或区。</td>
+        </tr>
+        <tr>
+          <td>包含因素</td>
+          <td>分类表 -> 因素类型</td>
+          <td>某个 Excel sheet 下面有哪些因素类型。</td>
+        </tr>
+        <tr>
+          <td>包含数据</td>
+          <td>因素类型 -> 数据实例</td>
+          <td>某个因素类型下面有哪些 GPKG 单条数据。</td>
+        </tr>
+        <tr>
+          <td>拥有位置</td>
+          <td>数据实例 -> 空间位置</td>
+          <td>某条 GPKG 数据对应的空间范围和中心点。</td>
+        </tr>
+        <tr>
+          <td>位于行政区</td>
+          <td>数据实例 -> 行政区</td>
+          <td>后续如果能通过空间计算判断归属，可以把数据挂到省、市、县。</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
